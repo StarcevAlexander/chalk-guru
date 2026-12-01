@@ -1,0 +1,13 @@
+[package]
+name = "chalk-guru"
+version = "0.1.0"
+edition = "2024"
+description = "Chalk-style terminal string styling for Rust - chained fg/bg colors (16 basic, bright, 256-color, truecolor), modifiers (bold, dim, italic, underline, inverse, hidden, strikethrough, overline, blink), chalk-template strings, correct open/close ordering and color-level detection (NO_COLOR, truecolor)"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/StarcevAlexander/chalk-guru"
+homepage = "https://github.com/StarcevAlexander/chalk-guru"
+readme = "README.md"
+keywords = ["chalk", "ansi", "color", "terminal", "cli"]
+categories = ["command-line-interface"]
+
+[dependencies]
